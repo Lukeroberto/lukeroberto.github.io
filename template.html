@@ -1,22 +1,36 @@
-<DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>$title$</title>
+    $if(description)$
+    <meta name="description" content="$description$">
+    $endif$
     $for(css)$
-    <link rel="stylesheet" href="$css$" />
+    <link rel="stylesheet" href="$css$">
     $endfor$
-    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+    $if(mathjax)$
+    $if(highlighting-css)$
+    <style>$highlighting-css$</style>
+    $endif$
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    $endif$
 </head>
 <body>
     <div class="site-content">
         <header>
-            <h1>$title$</h1>
-            <nav>
+            <p class="site-nav">
                 $if(is_post)$
-                <a href="../index.html">Back to Home</a> $endif$
-            </nav>
+                <a href="../index.html">← Home</a>
+                $else$
+                <a href="index.html">Home</a>
+                $endif$
+            </p>
+            <h1>$title$</h1>
+            $if(date)$
+            <p class="post-meta">$date$</p>
+            $endif$
         </header>
         <main>
             $body$
@@ -24,14 +38,11 @@
     </div>
     <footer>
         <div class="footer-content">
-            <div class="footer-section contact">
-                <a href="https://github.com/lukeroberto">GitHub</a> |
-                <a href="https://linkedin.com/in/lukeroberto">LinkedIn</a>
-            </div>
+            <a href="https://github.com/lukeroberto">GitHub</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://linkedin.com/in/lukeroberto">LinkedIn</a>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2025 Luke Roberto. All rights reserved.</p>
-        </div>
+        <p class="footer-bottom">&copy; 2026 Luke Roberto</p>
     </footer>
 </body>
 </html>

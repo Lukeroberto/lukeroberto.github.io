@@ -4,6 +4,7 @@ title: Luke's Blog
 
 Things I have been writing about and exploring recently.
 
+- [Epiplexity, Soft Priors, and Compression](posts/epiplexity-and-soft-priors.html)
 - [OaK Architecture](posts/oak.html)
 - [Weather Prediction](posts/deepmind_weather.html)
 - [Muon Optimizer](posts/muon.html)

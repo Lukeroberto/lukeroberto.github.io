@@ -32,8 +32,9 @@ body {
 }
 
 .site-content {
-    max-width: 80ch !important;
-    outline: 2px solid red;
+    width: min(80ch, 100%);
+    margin: 0 auto;
+    padding: 1.5rem 1.25rem 3rem;
 }
 
 h1 { line-height: 1.2; margin: 0.5rem 0 1rem; font-size: clamp(1.6rem, 4vw, 2.25rem); }
